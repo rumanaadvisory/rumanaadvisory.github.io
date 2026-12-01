@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Website and course project: scope and timeline</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#f5f0e8;--fg:#1e2d35;--primary:#1a6b6a;--muted-fg:#5e6b72;
+  --card:#f0eadf;--secondary:#e6e0d4;--border:#d9d3c6;--paper:#fffdf9;
+}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--fg);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400}
+.container{max-width:1100px;margin:0 auto;padding:0 1rem}
+
+header{padding:2.5rem 0 1.5rem}
+.brand{font-size:.8125rem;font-weight:500;letter-spacing:.05em;text-transform:uppercase;color:var(--muted-fg);margin-bottom:2rem}
+h1{font-size:2rem;line-height:1.15;margin-bottom:1rem}
+@media(min-width:768px){h1{font-size:2.5rem}}
+.meta{font-size:.875rem;color:var(--muted-fg)}
+.intro{max-width:46rem;margin-top:1.25rem}
+.intro p{margin-bottom:.6rem}
+
+/* Timeline table */
+.timeline{margin:1.5rem 0 2.5rem;width:100%;border-collapse:separate;border-spacing:0;background:var(--paper);border:1px solid var(--border);border-radius:.75rem;overflow:hidden}
+.timeline th{background:var(--secondary);text-align:left;font-size:.75rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--fg);padding:.75rem 1rem;vertical-align:bottom}
+.timeline td{padding:1rem;vertical-align:top;border-top:1px solid var(--border);font-size:.875rem}
+.timeline col.c-month{width:11%}
+.timeline col.c-plain{width:28%}
+.timeline col.c-provides{width:22%}
+.timeline col.c-formal{width:39%}
+.month{font-weight:600;white-space:nowrap}
+.formal{color:var(--muted-fg)}
+.formal strong{display:block;color:var(--fg);font-weight:600;margin-bottom:.35rem}
+.formal .tech{margin-top:.5rem;font-size:.8125rem}
+.formal .tech span{font-weight:600}
+.formal .tech em{font-style:italic}
+.cell-label{display:none}
+
+/* Lists */
+.lists{display:grid;gap:2rem;margin-bottom:2.5rem}
+@media(min-width:768px){.lists{grid-template-columns:1fr 1fr}}
+h2{font-size:1.5rem;margin-bottom:.75rem}
+ul{list-style:none}
+li{padding-left:1rem;position:relative;margin-bottom:.4rem}
+li::before{content:"•";color:var(--primary);position:absolute;left:0}
+.after{padding-bottom:3rem}
+
+footer{padding:1.5rem 0;border-top:1px solid var(--border);font-size:.8125rem;color:var(--muted-fg)}
+
+/* Small screens: each month becomes a card */
+@media(max-width:820px){
+  .timeline,.timeline tbody,.timeline tr,.timeline td{display:block;width:100%}
+  .timeline thead{display:none}
+  .timeline{background:transparent;border:none;border-radius:0}
+  .timeline tr{background:var(--paper);border:1px solid var(--border);border-radius:.75rem;margin-bottom:1rem;overflow:hidden}
+  .timeline td{border-top:1px solid var(--border)}
+  .timeline td:first-child{border-top:none;background:var(--secondary)}
+  .cell-label{display:block;font-size:.6875rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted-fg);margin-bottom:.3rem}
+  .month .cell-label{display:none}
+}
+
+@media print{
+  body{background:#fff;font-size:11px}
+  header{padding-top:0}
+  .timeline{border-radius:0}
+  .timeline tr{break-inside:avoid}
+  footer{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <p class="brand">Rumana Tech Works</p>
+    <h1>Website and course project: scope and timeline</h1>
+    <p class="meta">Prepared by Rumana Hussain, Rumana Tech Works, for Shakira Hunt, Shakira Hunt Creative Studio.</p>
+    <p class="meta">December 1, 2026</p>
+    <div class="intro">
+      <p>This is structured as a 5-month project. At the end of each month, Client reviews and approves the work before the next milestone starts.</p>
+      <p>Milestones may be adjusted by mutual agreement in writing, based on availability of content/materials or other factors.</p>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <table class="timeline">
+    <colgroup>
+      <col class="c-month"><col class="c-plain"><col class="c-provides"><col class="c-formal">
+    </colgroup>
+    <thead>
+      <tr>
+        <th>Month</th>
+        <th>Plain-language description for Client</th>
+        <th>Client provides</th>
+        <th>Milestone (Services Agreement language aligned to expected wording in the Portuguese system)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="month">December 2026</td>
+        <td><span class="cell-label">Plain-language description</span>The project starts with a review of Client's current website, links, and tools, and a plan for how everything should connect. Then work begins on Client's new website on Wix, using Client's design and content.</td>
+        <td><span class="cell-label">Client provides</span>Design, logo, colors, fonts, photos, and page text. Access to Squarespace and Wix.</td>
+        <td class="formal"><span class="cell-label">Services Agreement language</span><strong>Systems analysis and website development</strong>Analyze Client's current website, software, and web links, and the business processes they support. Identify and evaluate inefficiencies in how these systems connect, and write functional specifications for the new system. Develop up to [5] website pages, integrating the images and other files Client supplies.<p class="tech"><span>Technical description:</span> <em>Website development</em></p></td>
+      </tr>
+      <tr>
+        <td class="month">January 2027</td>
+        <td><span class="cell-label">Plain-language description</span>The new website goes live on Client's domain. Old links still work and send people to the right new pages. Every link Client uses (social profiles, link-in-bio, email signature) points to the new site.</td>
+        <td><span class="cell-label">Client provides</span>Access to the domain account. A list of the places where Client's links appear.</td>
+        <td class="formal"><span class="cell-label">Services Agreement language</span><strong>Website deployment and systems integration</strong>Configure website hosting, security, and user access. Connect the website to Client's domain and configure redirects from old web addresses. Modify and connect Client's systems so all web links lead to the new website or to one central address Client approves. Verify that website functions meet the requirements.<p class="tech"><span>Technical description:</span> <em>Website development; software configuration</em></p></td>
+      </tr>
+      <tr>
+        <td class="month">February 2027</td>
+        <td><span class="cell-label">Plain-language description</span>The masterclass page goes live on Kajabi. People can sign up, get the free resource, pay for the course, and receive a confirmation email. The page is linked from the website.</td>
+        <td><span class="cell-label">Client provides</span>Course details, price, the free resource, and page text. Access to Kajabi.</td>
+        <td class="formal"><span class="cell-label">Services Agreement language</span><strong>Course sales software</strong>Configure the course sales and payment software, and integrate it with the website. Develop one course page and registration form, with delivery of [free resource] and an automated purchase confirmation. Verify that program functions meet the requirements.<p class="tech"><span>Technical description:</span> <em>Software configuration</em></p></td>
+      </tr>
+      <tr>
+        <td class="month">March 2027</td>
+        <td><span class="cell-label">Plain-language description</span>When people message Client on [Instagram] with a keyword, they get an automatic reply, such as a link to the course page.</td>
+        <td><span class="cell-label">Client provides</span>Keywords and replies. Access to ManyChat and Client's [Instagram] account.</td>
+        <td class="formal"><span class="cell-label">Services Agreement language</span><strong>Chat automation</strong>Configure up to [2] automated chat workflows on Client's [social media account], and adapt the software to Client's requirements, for example a keyword reply that links to the course page. Test the workflows and document the results.<p class="tech"><span>Technical description:</span> <em>Digital automation of chat functionality</em></p></td>
+      </tr>
+      <tr>
+        <td class="month">April 2027</td>
+        <td><span class="cell-label">Plain-language description</span>Client's emails go out automatically on the chosen schedule. Then everything is tested together, from Client's social profiles to the website, the course page, and the emails, to make sure it all works.</td>
+        <td><span class="cell-label">Client provides</span>Email text and the send schedule.</td>
+        <td class="formal"><span class="cell-label">Services Agreement language</span><strong>Email automation and system testing</strong>Configure one automated email sequence for [requirements to be confirmed with Client]. Run, analyze, and document end-to-end tests of all connected systems, and report technical problems and solutions.<p class="tech"><span>Technical description:</span> <em>Digital automation of text functionality</em></p></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="lists">
+    <section>
+      <h2>Included</h2>
+      <ul>
+        <li>Up to [5] website pages</li>
+        <li>One course page</li>
+        <li>Up to [2] automated chat replies</li>
+        <li>One automated email series</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Not included</h2>
+      <ul>
+        <li>Website or brand design</li>
+        <li>Writing the text for the website, emails, or chat replies</li>
+        <li>Ongoing updates to website content</li>
+        <li>Photos, videos, or graphics</li>
+        <li>Paid ads</li>
+        <li>Subscription costs for Wix, Kajabi, ManyChat, and the domain, paid directly by Client</li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="after">
+    <h2>After April 2027</h2>
+    <p>Client can continue month to month for changes or additions, agreed in advance in writing.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">Rumana Tech Works · Prepared December 1, 2026</div>
+</footer>
+
+</body>
+</html>
