@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Hidden page: not linked from the site, and search engines are told not to index it -->
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Statement of Work: Focus Access | Rumana Advisory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sky: #d6dfe3;
+    --cream: #faf8f4;
+    --paper: #ffffff;
+    --line: #e2dccf;
+    --ink: #1f2d3a;
+    --ink-soft: #4a5862;
+    --orange: #c8643a;
+    --mustard: #e2b155;
+    --teal: #3a8a7a;
+    --green: #2a7a64;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --fs-xl: clamp(28px, 3.4vw, 36px);
+    --fs-lg: 23px;
+    --fs-md: 17px;
+    --fs-base: 15px;
+    --fs-sm: 13px;
+    --max: 920px;
+    --gutter: clamp(24px, 5vw, 64px);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--cream); color: var(--ink);
+    font-family: var(--sans); font-size: var(--fs-base); line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--green); }
+  p { margin: 0 0 10px; }
+  .wrap { max-width: calc(var(--max) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--ink); margin: 0; }
+  h1 { font-size: var(--fs-xl); line-height: 1.15; margin-bottom: 18px; text-wrap: balance; }
+  h2 { font-size: var(--fs-lg); line-height: 1.25; margin-bottom: 12px; }
+  h3 { font-size: var(--fs-md); line-height: 1.3; margin-bottom: 4px; }
+  .label { font-size: var(--fs-sm); font-weight: 600; color: var(--ink-soft); margin-bottom: 6px; }
+  .soft { color: var(--ink-soft); }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  li strong { font-weight: 600; }
+
+  .nav { background: var(--sky); border-bottom: 1px solid #c5d2d8; }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand { font-family: var(--serif); font-size: var(--fs-md); color: var(--ink); text-decoration: none; }
+  .nav .tag { font-size: var(--fs-sm); font-weight: 600; color: var(--ink-soft); }
+
+  .hero { background: var(--sky); padding: 36px 0 44px; }
+  .meta { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 8px 40px; font-size: var(--fs-sm); }
+  .meta dt { font-weight: 600; color: var(--ink-soft); }
+  .meta dd { margin: 0; color: var(--ink); }
+
+  section { padding: 44px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  .section-head { max-width: 700px; margin-bottom: 20px; }
+  .section-head p { color: var(--ink-soft); }
+  .prose { max-width: 700px; }
+
+  /* Options */
+  .options { display: grid; gap: 18px; }
+  .option {
+    background: var(--paper); border: 1px solid var(--line); border-radius: 10px;
+    border-top: 4px solid var(--bar); padding: 20px 22px;
+  }
+  .c-orange { --bar: var(--orange); }
+  .c-mustard { --bar: var(--mustard); }
+  .c-teal { --bar: var(--teal); }
+  .option-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; margin-bottom: 4px; }
+  .badge {
+    font-size: 12px; font-weight: 600; color: var(--paper); background: var(--green);
+    border-radius: 999px; padding: 2px 10px;
+  }
+  .option .summary { color: var(--ink-soft); margin-bottom: 14px; }
+  .option ul { color: var(--ink-soft); margin-bottom: 16px; }
+  .option ul strong { color: var(--ink); }
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 24px; border-top: 1px solid var(--line); padding-top: 12px; font-size: var(--fs-sm); }
+  .facts dt { font-weight: 600; color: var(--ink-soft); }
+  .facts dd { margin: 0; }
+
+  /* Team table */
+  table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); background: var(--paper); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; color: var(--ink-soft); background: var(--cream); }
+  tr:last-child td { border-bottom: none; }
+  td strong { font-weight: 600; display: block; }
+  td .role { color: var(--ink-soft); }
+
+  /* Timeline */
+  .timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; list-style: none; padding: 0; }
+  .timeline li { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; border-top: 4px solid var(--bar); padding: 14px 16px; margin: 0; }
+  .timeline .label { margin-bottom: 2px; }
+  .timeline ul { color: var(--ink-soft); font-size: var(--fs-sm); margin-top: 8px; padding-left: 16px; }
+  .timeline ul li { background: none; border: none; padding: 0; margin-bottom: 4px; border-radius: 0; }
+
+  /* Fees */
+  .fees { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .fee { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .fee .amount { font-family: var(--serif); font-size: var(--fs-lg); margin: 6px 0 8px; }
+  .fee p, .fee ul { color: var(--ink-soft); font-size: var(--fs-sm); }
+
+  ol.steps { padding-left: 20px; max-width: 700px; }
+  ol.steps li { margin-bottom: 8px; }
+
+  .contact { background: var(--sky); }
+  .contact .btn {
+    display: inline-block; padding: 11px 20px; border-radius: 6px; font-weight: 600;
+    text-decoration: none; background: var(--ink); color: var(--cream); margin: 6px 12px 0 0;
+  }
+  .contact .btn:hover { background: var(--green); }
+
+  footer { background: var(--ink); color: #b9c6cc; font-size: var(--fs-sm); padding: 20px 0; }
+
+  @media (max-width: 860px) {
+    .timeline, .fees { grid-template-columns: 1fr 1fr; }
+    .meta { grid-template-columns: auto auto; }
+  }
+  @media (max-width: 560px) {
+    :root { --fs-lg: 21px; --fs-md: 16px; --gutter: 16px; }
+    .timeline, .fees, .facts, .meta { grid-template-columns: 1fr; }
+    table, thead, tbody, tr, th, td { display: block; }
+    thead { display: none; }
+    td { border-bottom: none; padding: 4px 14px; }
+    tr { border-bottom: 1px solid var(--line); padding: 8px 0; }
+    td::before { content: attr(data-col); display: block; font-weight: 600; color: var(--ink-soft); }
+  }
+  @media print {
+    body { background: #fff; font-size: 12px; }
+    .nav, .contact, footer { display: none; }
+    .hero { background: none; padding-top: 0; }
+    section { padding: 20px 0; }
+    .option, .timeline li, .fee, table { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="https://rumanaadvisory.com">Rumana Advisory</a>
+    <span class="tag">Proposal · Focus Access</span>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="label">Statement of Work</p>
+    <h1>Focus Access advisory and operational strategy</h1>
+    <dl class="meta">
+      <div><dt>Prepared for</dt><dd>Kunal Sethy, Focus Healthspan</dd></div>
+      <div><dt>Prepared by</dt><dd>Rumana Hussain, Rumana Advisory</dd></div>
+      <div><dt>Date</dt><dd>November 30, 2026</dd></div>
+      <div><dt>Target start</dt><dd>December 2026, before the holiday break</dd></div>
+    </dl>
+  </div>
+</header>
+
+<section id="background">
+  <div class="wrap prose">
+    <h2>Background and objectives</h2>
+    <p>Focus Healthspan is launching Focus Access, an AI-native voice and workflow platform that connects affordable housing communities with healthcare providers.</p>
+    <p>The near-term goal is to deploy Focus Access in two HumanGood affordable housing communities by the end of Q1 2027. The deployment sets up warm referral and engagement pathways to Enhanced Care Management (ECM) providers and prepares Focus Access for direct commercial ECM contracts in H2 2027.</p>
+    <p>This engagement provides knowledge transfer from prior HumanGood work, clinical workflow design, and validation with ECM providers, so the pilot is operationally sound and safe for residents, and the product fits the ECM market.</p>
+  </div>
+</section>
+
+<section id="options">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Scope options</h2>
+      <p>Three options are outlined below, to fit budget, timing and priorities.</p>
+    </div>
+
+    <div class="options">
+      <article class="option c-orange">
+        <div class="option-head">
+          <p class="label" style="margin:0">Option 1</p>
+          <h3>Core foundation: SDOH knowledge transfer and HumanGood pilot operations</h3>
+        </div>
+        <p class="summary">Transfers learnings from prior HumanGood work and reduces risk for the Q1 2027 pilot in two communities.</p>
+        <ul>
+          <li><strong>SDOH digitization blueprint:</strong> Synthesize findings, baseline metrics and workflow learnings from the prior manual SDOH assessment with HumanGood, and translate them into product specifications for voice AI workflows.</li>
+          <li><strong>Resident Service Coordinator (RSC) workflows and guardrails:</strong> Design escalation pathways, non-punitive intervention triggers, and guardrails for sensitive resident needs, such as acute medical distress, utility shutoffs and food insecurity.</li>
+          <li><strong>Housing stakeholder alignment:</strong> Support alignment with HumanGood leadership (Kendra and Teresa) on resident engagement protocols, reducing staff burden, and pilot governance.</li>
+          <li><strong>Pilot success metrics:</strong> Set operational and clinical KPIs for the two pilot communities.</li>
+        </ul>
+        <dl class="facts">
+          <div><dt>Duration</dt><dd>8 weeks (December 2026 – February 2027)</dd></div>
+          <div><dt>Time</dt><dd>About 8–10 hours a week, mostly asynchronous, with scheduled check-ins</dd></div>
+          <div><dt>Structure</dt><dd>Fixed fee, by milestone</dd></div>
+        </dl>
+      </article>
+
+      <article class="option c-teal">
+        <div class="option-head">
+          <p class="label" style="margin:0">Option 2</p>
+          <h3>End-to-end operational launch and ECM validation</h3>
+          <span class="badge">Recommended</span>
+        </div>
+        <p class="summary">Covers the HumanGood Q1 pilot and early validation with ECM providers, to speed commercial readiness for H2 2027.</p>
+        <ul>
+          <li><strong>Everything in Option 1:</strong> SDOH blueprint, RSC workflows, housing alignment and pilot KPIs.</li>
+          <li><strong>ECM operational value proposition:</strong> Define how Focus Access turns cold housing rosters into warm referrals, reduces documentation burden for Lead Care Managers, and captures the encounter-level data required for CalAIM billing.</li>
+          <li><strong>Care management system integration:</strong> Map integration friction points and documentation flows across care management systems (for example, Persimmony and Pear Suite) to inform engineering requirements.</li>
+          <li><strong>ECM market and pilot partner discovery:</strong> Design interview guides and run validation sessions with 3–5 candidate ECM and Community Supports providers.</li>
+          <li><strong>Payer and technical assistance channel strategy:</strong> Frame partnership opportunities with Managed Care Plans (for example, Partnership HealthPlan), using state technical assistance funding (PATH TA).</li>
+        </ul>
+        <dl class="facts">
+          <div><dt>Duration</dt><dd>12 weeks (December 2026 – March 2027)</dd></div>
+          <div><dt>Time</dt><dd>About 12–15 hours a week</dd></div>
+          <div><dt>Structure</dt><dd>Phased milestones with monthly checkpoints</dd></div>
+        </dl>
+      </article>
+
+      <article class="option c-mustard">
+        <div class="option-head">
+          <p class="label" style="margin:0">Option 3</p>
+          <h3>Strategic advisory retainer</h3>
+        </div>
+        <p class="summary">A flexible retainer for ongoing advice across clinical operations, product and go-to-market strategy.</p>
+        <ul>
+          <li><strong>Cross-functional advising:</strong> Weekly advising with Kunal Sethy, Emily Olson (clinical operations and product), Liza Freiberger (product strategy) and Dr. Tim Puri (fractional CMO).</li>
+          <li><strong>Strategic and operational reviews:</strong> Review product specs, escalation protocols and provider outreach decks, and give direction as needed.</li>
+          <li><strong>Subject matter expertise:</strong> Asynchronous availability, and attendance at key partner discussions with HumanGood and ECM prospects.</li>
+        </ul>
+        <dl class="facts">
+          <div><dt>Duration</dt><dd>3 months, then renewable monthly</dd></div>
+          <div><dt>Time</dt><dd>5–7 hours a week</dd></div>
+          <div><dt>Structure</dt><dd>Monthly retainer</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Team roles</h2>
+      <p>Each person's focus, and where my work connects to theirs, so the core team's work doesn't overlap.</p>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Team member</th><th>Primary focus</th><th>Where my work connects</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-col="Team member"><strong>Kunal Sethy</strong><span class="role">Initiative lead</span></td>
+          <td data-col="Primary focus">Overall strategy, commercial partnerships, executive leadership</td>
+          <td data-col="Where my work connects">Strategic alignment, go-to-market validation, core deliverables</td>
+        </tr>
+        <tr>
+          <td data-col="Team member"><strong>Emily Olson</strong><span class="role">Clinical operations and product lead</span></td>
+          <td data-col="Primary focus">Field engagement, hands-on pilot execution, product features</td>
+          <td data-col="Where my work connects">Knowledge transfer, clinical guardrails, operational handoffs</td>
+        </tr>
+        <tr>
+          <td data-col="Team member"><strong>Liza Freiberger</strong><span class="role">Product advisor</span></td>
+          <td data-col="Primary focus">Core product architecture, UX and product strategy (2–5 hours a week)</td>
+          <td data-col="Where my work connects">Workflow requirements, system constraints</td>
+        </tr>
+        <tr>
+          <td data-col="Team member"><strong>Dr. Tim Puri</strong><span class="role">Fractional CMO</span></td>
+          <td data-col="Primary focus">Clinical governance, population health methods, quality metrics</td>
+          <td data-col="Where my work connects">Clinical escalation thresholds, safety workflows</td>
+        </tr>
+        <tr>
+          <td data-col="Team member"><strong>Daniel and Luca</strong><span class="role">Engineering and voice AI</span></td>
+          <td data-col="Primary focus">Platform development, voice AI pipeline</td>
+          <td data-col="Where my work connects">Integration specs, data documentation schema</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Timeline and milestones</h2>
+      <p>Based on Option 2.</p>
+    </div>
+    <ol class="timeline">
+      <li class="c-orange">
+        <p class="label">December 2026 · Weeks 1–2</p>
+        <h3>Alignment</h3>
+        <ul>
+          <li>Kickoff and context sync</li>
+          <li>Review of prior HumanGood data</li>
+          <li>Final scope</li>
+        </ul>
+      </li>
+      <li class="c-mustard">
+        <p class="label">January 2027 · Weeks 3–6</p>
+        <h3>Workflow build</h3>
+        <ul>
+          <li>SDOH digitization spec</li>
+          <li>Escalation guardrails</li>
+          <li>Housing alignment meeting</li>
+        </ul>
+      </li>
+      <li class="c-teal">
+        <p class="label">February 2027 · Weeks 7–9</p>
+        <h3>Pilot preparation</h3>
+        <ul>
+          <li>RSC training materials</li>
+          <li>Persimmony and Pear Suite specs</li>
+          <li>Provider outreach deck</li>
+        </ul>
+      </li>
+      <li class="c-orange">
+        <p class="label">March 2027 · Weeks 10–12</p>
+        <h3>Launch and discovery</h3>
+        <ul>
+          <li>Two communities live</li>
+          <li>ECM validation synthesis</li>
+          <li>Commercial roadmap handoff</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="fees">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Fees and payment terms</h2>
+    </div>
+    <div class="fees">
+      <div class="fee">
+        <p class="label">Option 1 · Core foundation</p>
+        <p class="amount">$X,XXX</p>
+        <p>Fixed fee. 50% invoiced at signing and 50% on delivery of the final deliverables.</p>
+      </div>
+      <div class="fee">
+        <p class="label">Option 2 · Launch and ECM validation</p>
+        <p class="amount">$XX,XXX</p>
+        <p>Invoiced in three monthly installments:</p>
+        <ul>
+          <li>Month 1, kickoff and SDOH blueprint: 35%</li>
+          <li>Month 2, workflows, integration specs and discovery setup: 35%</li>
+          <li>Month 3, pilot readiness and ECM validation synthesis: 30%</li>
+        </ul>
+      </div>
+      <div class="fee">
+        <p class="label">Option 3 · Advisory retainer</p>
+        <p class="amount">$X,XXX / month</p>
+        <p>Billed at the start of each 30-day period.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="next-steps">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Next steps</h2>
+    </div>
+    <ol class="steps">
+      <li><strong>Choose an option:</strong> Review the options together, select a scope, and adjust weekly hours.</li>
+      <li><strong>Review the core spec:</strong> I'll review the team matrix and product spec when they arrive this week.</li>
+      <li><strong>Start:</strong> Finalize the agreement and dates, and begin before Christmas 2026.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <p>Reach me by email or book time directly.</p>
+    <a class="btn" href="mailto:rumana@rumanaadvisory.com">Email Rumana</a>
+    <a class="btn" href="https://book.rumanaadvisory.com/coo-ops">Book a call</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Rumana Advisory LLC · Prepared for Focus Healthspan. Confidential.</div>
+</footer>
+
+</body>
+</html>
